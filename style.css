@@ -1,0 +1,83 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 400px;
+    text-align: center; 
+}
+.container h1 {
+    margin: 0;
+    color: #888;
+    font-size: 25px;
+}
+.container p {
+    margin-bottom: 20px;
+    position: relative;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dce4ec;
+    border-radius: 10px;
+    outline: none;
+    box-sizing: border-box;
+    transition: #dce4ec 0.3 ease;
+    background-color: #fff;
+}
+input:focus , textarea:focus {
+    border-color: #3498db;
+}
+textarea {
+    height: 100px;
+    resize: none;
+}
+button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg , #4facfe 0% ,#00f2fe );
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);
+    transition: 0.3;
+    transform: 0.2s;
+    opacity: 0.3;
+    margin-bottom: 20px;
+}
+button:hover{
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+button :disabled{
+    background: #ccc;
+    box-shadow: none;
+    cursor:not-allowed;
+}
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+input[type="checkbox"] {
+    cursor: pointer;
+}

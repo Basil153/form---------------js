@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+<div class="container">
+    <div class="content">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you!</p>
+    </div>
+    
+    <form id="contactForm">
+        <div class="input-group">
+            <input type="text" id="fullName" placeholder="Full Name" required>
+            <span class="status-icon"></span> </div>
+
+        <div class="input-group">
+            <input type="email" id="email" placeholder="Email Address" required>
+            <span class="status-icon"></span>
+        </div>
+
+        <div class="input-group">
+            <textarea id="message" placeholder="Type your message here..." required></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn" disabled>Submit</button>
+
+        <div class="checkbox-group">
+            <input type="checkbox" id="terms">
+            <label for="terms">I agree to terms and conditions</label>
+        </div>
+    </form>
+</div>
+<script src="./index.js"></script></body>
+</html>
